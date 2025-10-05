@@ -1,0 +1,81 @@
+.forecast {
+  width: 100%;
+  max-width: 800px;
+}
+
+.forecast-title {
+  color: white;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.forecast-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.forecast-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.forecast-date {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.forecast-condition {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+  opacity: 0.95;
+}
+
+.forecast-temps {
+  font-size: 1.5rem;
+  font-weight: 300;
+}
+
+.temp-high {
+  font-weight: 500;
+}
+
+.temp-low {
+  opacity: 0.8;
+}
+
+.temp-divider {
+  margin: 0 8px;
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  .forecast-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .forecast-card {
+    padding: 20px;
+  }
+
+  .forecast-title {
+    font-size: 1.5rem;
+  }
+}
